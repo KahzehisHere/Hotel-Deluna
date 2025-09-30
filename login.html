@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fontawesome-free-6.5.2-web/css/all.min.css">
+    <title>Login & Registration</title>
+    <link rel="stylesheet" href="css/login.css">
+    <script src="js/login.js" type="text/javascript" defer></script>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="form-box login">
+            <h2>Login</h2>
+            <form action="index.html" method="get" id="loginForm" name="loginForm" autocomplete="off">
+                <div class="wrong-box">
+                    <span class="icon"><img src="image/Login/icon/invalid.png" alt="Wrong Icon" width="16" , height="16"
+                            id="invalidIcon"></span>
+                    <label id="invalid"></label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><img src="image/Login/icon/userIcon.png" alt="User Icon" width="16" height="16"></span>
+                    <input type="text" required id="nameEnter1">
+                    <label>Username</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><img src="image/Login/icon/lockIcon.png" alt="Lock Icon" width="16" height="16"></span>
+                    <input type="password" id="mypassword1" required>
+                    <label>Password</label>
+                </div>
+                <div class="show-password">
+                    <label><input type="checkbox" onclick="showPass1()"> Show password</label>
+                </div>
+                <button type="submit" class="btn" onclick="userLogin()">Login</button>
+                <div class="login-register">
+                    <p>Don't have an account? <a href="#" class="register-link">Register</a></p>
+                </div>
+            </form>
+        </div>
+        <div class="form-box register">
+            <h2>Registration</h2>
+            <form autocomplete="off" id="registerForm" name="registerForm" method="get">
+                <div class="wrong-box">
+                    <span class="icon2"><img src="image/Login/icon/invalid.png" alt="Wrong Icon" width="16" , height="16"
+                            id="invalidIcon2"></span>
+                    <label id="invalid2"></label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><img src="image/Login/icon/userIcon.png" alt="User Icon" width="16" height="16"></span>
+                    <input type="text" required id="nameEnter2">
+                    <label>Username</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><img src="image/Login/icon/lockIcon.png" alt="Lock Icon" width="16" height="16"></span>
+                    <input type="password" id="mypassword2" required>
+                    <label>Password</label>
+                </div>
+                <div class="show-password">
+                    <label><input type="checkbox" onclick="showPass2()"> Show password</label>
+                </div>
+                <button type="button" class="btn" onclick="userRegister()">Register</button>
+                <div class="login-register">
+                    <p>Already have an account? <a href="#" class="login-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

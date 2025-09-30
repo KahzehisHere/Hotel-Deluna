@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> <!--Icon-->
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="homepage.java">
+    <title>Hotel Del Luna || HDL&IU</title>
+
+
+</head>
+<!--Javascript nav-->
+<script>
+  var prevScrollpos = window.pageYOffset;
+  window.onscroll = function() {
+  var currentScrollPos = window.pageYOffset;
+    if (prevScrollpos > currentScrollPos) {
+      document.getElementById("navbar").style.top = "0";
+    } else {
+      document.getElementById("navbar").style.top = "-140px";
+    }
+    prevScrollpos = currentScrollPos;
+  }
+  </script>
+  
+
+
+<body>
+    <nav id="navbar">
+      <img src="logowithslogan.png" alt="">
+        <h1>Hotel De Luna&<span>IU</span></h1>
+        <ul class="links">
+            <li class="appear"><a href="homepage.html">H<span>om</span>e</a></li>
+            <li class="#"><a href="testing.html">B<span>lo</span>g</a></li>
+            <li class="#"><a href="#">R<span>oo</span>m</a></li>
+            <li class="#"><a href="#"><span>A</span>b<span>o</span>u<span>t</span></a></li>
+            <li class="cart"><i class="fa-solid fa-cart-shopping"></i></li>
+    
+            <li class="user"><i class="fa-regular fa-user"></i></li>
+
+        </ul>
+    </nav>
+    <header class="section_container header_container" id="header">
+
+        <div class="header_image_container" >
+            <div class="header_content">
+              <h1>Enjoy Your Vacation~</h1>
+              <p>Book Hotel and enjoy your Holiday</p>
+            </div>
+            <div class="booking_container">
+                <form>
+                    <div class="form_group">
+                      <div class="input_group">
+                        <input type="text" />
+                        <label>Location</label>
+                      </div>
+                      <p>Where are you going?</p>
+                    </div>
+                    <div class="form_group">
+                      <div class="input_group">
+                        <input type="text" />
+                        <label>Check In</label>
+                      </div>
+                      <p>Add date</p>
+                    </div>
+                    <div class="form_group">
+                      <div class="input_group">
+                        <input type="text" />
+                        <label>Check Out</label>
+                      </div>
+                      <p>Add date</p>
+                    </div>
+                    <div class="form_group">
+                      <div class="input_group">
+                        <input type="text" />
+                        <label>Guests</label>
+                      </div>
+                      <p>Add guests</p>
+                    </div>
+                  </form>
+                <button class="btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        
+    </header>
+
+    <div id="homepage1">
+      <h1>Welcome to Our Hotel</h1>
+    </div>
+  
+    <section class="section_container popular_container">
+      <a href="book.html"><h2 class="section_header">Featured IN.</h2></a>
+      <p>Experience unparalleled luxury and hospitality at our exquisite retreat in the 
+        heart of Hotel Del Luna</p>
+      <div class="popular_grid">
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+        <div class="popular_card">
+          <img src="background.jpg" alt="#" />
+          <div class="popular_content">
+            <div class="popular_card_header">
+              <h4>Hotel Del Luna</h4>
+              <h4>$499</h4>
+            </div>
+            <a href="book.html"><p>Explore More</p></a>
+          </div>
+        </div>
+
+    </section>
+    <!--Room & Rate-->
+    <section class="section_container popular_container">
+        <h2 class="section_header">ROOMS & RATE.</h2>
+        <p>Discover comfort and style at unbeatable rates in our meticulously designed rooms</p>
+        
+    </section>
+
+    <section>
+      <div class="wrapper">
+        <ul class="img-grid">
+          <li>
+            <a href="#" class="overlay-container" data-overlay-text="">
+              <img src="background.jpg" alt="Image capture goes here 01" class="overlay-img" />
+              <div class="middle">
+                <div class="text">Single Room</div>
+            
+              </div>
+              </a>
+          </li>
+          <li>
+            <a href="#" class="overlay-container" data-overlay-text="">
+              <img src="background.jpg" alt="Image capture goes here 02" class="overlay-img" />
+            </a>
+          </li>  
+          <li>
+            <a href="#" class="overlay-container" data-overlay-text="">
+              <img src="background.jpg" alt="Image capture goes here 03" class="overlay-img" />
+            </a>
+          </li>
+          <li>
+            <a href="#" class="overlay-container" data-overlay-text="">
+              <img src="background.jpg" alt="Image capture goes here 04" class="overlay-img" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <style>
+      .wrapper {
+      max-width: auto;
+      margin: 100px auto 0; /* Adjusted margin to center vertically and horizontally */
+}
+
+.wrapper ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 0 -5px; /* Compensate for space between images */
+}
+
+.wrapper .img-grid {
+  margin-top: -100px;
+}
+
+.wrapper li {
+  flex: 0 0 calc(25% - 10px); /* Adjusted width to accommodate the gap */
+  margin: 0 5px; /* Set the gap between images */
+}
+
+.wrapper img {
+  width: 100%; /* Ensure the image fills its container */
+  opacity: 1;
+  display: block;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.wrapper .middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+    .wrapper img:first-child, 
+    .wrapper img:last-child {
+      margin: 0;
+    }  
+    .wrapper .overlay-container {
+      display: block;
+      position: relative;
+    }
+    .wrapper .overlay-container::before {
+      content: attr(data-overlay-text);
+      font: 1em/1.5em 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      position: absolute;
+      z-index: 1;
+      top: 40%;
+      width: 100%;
+      text-align: center;
+      color: #fff;
+      background: transparent;
+      opacity: 0;
+      transform: translateY(0);
+      transition: all 0.3s;
+    }
+    .wrapper .overlay-container:hover::before {
+      opacity: 1;
+      transform: translateY(20px);
+    }
+    .wrapper .overlay-container .overlay-img {
+      transform: scale(1);
+      transition: all 0.3s;
+    }
+    .wrapper .overlay-container:hover .overlay-img {
+      transform: scale(1.2);
+      max-width: none;
+    
+    }
+    
+    </style>
+
+<section class="contact">
+ 
+  <h2 class="section_header">CONTACT US</h2>
+ 
+</section>
+
+    <section id="contact-details" class="section-p1">
+      <div class="details">
+        <span>GET IN TOUCH</span>
+        <h2>Visit one of our agency locations or contact us today</h2>
+        <h3>Head Manager</h3>
+        <div>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Ground Floor, Bangunan Tan Sri Khaw Kai Boh (Block A), Jalan Genting Kelang, Setapak, 53300 Kuala Lumpur, Federal Territory of Kuala Lumpur</p>  
+          </li>
+          
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <p>(6)03-41450123</p>  
+          </li>
+
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <p>info@tarc.edu.my</p>  
+          </li>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.5377912547206!2d101.72397681075792!3d3.215260552728737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc3843bfb6a031%3A0x2dc5e067aae3ab84!2z5Lic5aeR6Zi_6YO95ouJ5pu8566h55CG5LiO56eR5oqA5aSn5a2m!5e0!3m2!1szh-CN!2smy!4v1711293797357!5m2!1szh-CN!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      
+      </div>
+    </section>
+    <section id="form-details">
+      <form action="">
+        <span>LEAVE A MESSAGE</span>
+        <h2>We love to hear from you</h2>
+        <input type="text" placeholder="Your name">
+        <input type="text" placeholder="E-mail">
+        <input type="text" placeholder="Subject">
+        <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+        <button class="normal">Submit</button>
+      </form>
+
+      <div class="people">
+        <div>
+          <img src="people1.jpg" alt="">
+          <p><span>Kah Zeh</span> Senior Ponteng King <br> Phone: +000 123
+          000 77 99 <br>Email: kahzeh@babaab.com</p>
+        </div>
+        <div>
+          <img src="people2.jpg" alt="">
+          <p><span>Kah Zeh</span> Senior Ponteng King <br> Phone: +000 123
+          000 77 99 <br>Email: kahzeh@babaab.com</p>
+        </div>
+        <div>
+          <img src="people1.jpg" alt="">
+          <p><span>Kah Zeh</span> Senior Ponteng King <br> Phone: +000 123
+          000 77 99 <br>Email: kahzeh@babaab.com</p>
+        </div>
+        <div>
+          <img src="people1.jpg" alt="">
+          <p><span>Kah Zeh</span> Senior Ponteng King <br> Phone: +000 123
+          000 77 99 <br>Email: kahzeh@babaab.com</p>
+        </div>
+      </div>
+    </section>
+
+
+    <footer>
+      <div class="row">
+        <div class="col">
+          <img src="logowithslogan.png" class="logo">
+        </div>
+        <div class="col">
+          <h3>Office</h3>
+          <p>Heeeeeeeeeeeeeeeeeeeeeeeee</p>
+          <p>CHUA SHEN ZHE still single</p>
+          <p>From INdonesiaaa</p>
+          <p class="email-id">shenzhestillyoungstill@avaliable.com</p>
+          <h4>+60195726649</h4>
+        </div>
+        <div class="col">
+          <h3>Links</h3>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Features</a></li>
+            <li><a href="">Contact US MDFK</a></li>
+
+          </ul>
+            
+        </div>
+        
+        <div class="col">
+          <h3>Office</h3>
+          <p>Heeeeeeeeeeeeeeeeeeeeeeeee</p>
+          <p>CHUA SHEN ZHE still single</p>
+          <div class="social-media">
+
+            
+          
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright">Hotel Deluna&IU @ Website - All Rights Reserved..........</p>
+    </footer>
+</body>
+
+</html>

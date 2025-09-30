@@ -1,0 +1,135 @@
+<section class="">
+
+    <div class="avaliable">
+        <form action="" method="post">
+            <div class="flex">
+                <div class="box">
+                    <p>Check In <span>*</span></p>
+                    <input type="date"  name="check_in" class="input" required>
+                </div>
+                <div class="box">
+                    <p>Check Out <span>*</span></p>
+                    <input type="date"  name="check_in" class="input" required>
+                </div>
+                <div class="box">
+                    <p>adults <span>*</span></p>
+                    <select name="adults" class="input" required>
+                        <option value="1">1 adults</option>
+                        <option value="2">2 adults</option>
+                        <option value="3">3 adults</option>
+                        <option value="4">4 adults</option>
+                        <option value="5">5 adults</option>
+                        <option value="6">6 adults</option>
+
+                    </select>
+                </div>
+                <div class="box">
+                    <p>Childs <span>*</span></p>
+                    <select name="adults" class="input" required>
+                        <option value="-">0 child</option>
+                        <option value="1">1 child</option>
+                        <option value="2">2 childs</option>
+                        <option value="3">3 childs</option>
+                        <option value="4">4 childs</option>
+                        <option value="5">5 childs</option>
+                        <option value="6">6 childs</option>
+                    </select>
+                </div>
+            </div>
+            <input type="submit" value="Check avaliable" name="check" class="btn">
+        </form>
+    </div>
+
+    <div class="reservation">
+        <form action="" method="post">
+            <h3>Make a Reservation</h3>
+            <div class="flex">
+                <div class="box">
+                    <p>Your Name <span>*</span></p>
+                    <input type="text"  name="name" maxlength="50" required placeholder="Enter your Name" class="input">
+                </div>
+                <div class="box">
+                    <p>Your Email <span>*</span></p>
+                    <input type="email"  name="email" maxlength="50" required placeholder="Enter your Email" class="input">    
+            </div>
+            <div class="box">
+                <p>How many Person <span>*</span></p>
+                <input type="number"  name="number" maxlength="10" required placeholder="Enter the Number  of Person" class="input">
+            </div>
+            <div class="box">
+                <p>Rooms <span>*</span></p>
+                <select name="rooms" class="input" required>
+                    <option value="1"selected>1-Standard Rooms</option>
+                    <option value="2">2-Deluxe Rooms</option>
+                    <option value="3">3-Suite Rooms</option>
+                    <option value="4">4-Executive Rooms</option>
+                    <option value="5">5-JuniorSuite Rooms</option>
+                    <option value="6">6-PresidentialSuite Rooms</option>        
+                </select>    
+            </div>    
+            <div class="box">
+                <p>Childs <span>*</span></p>
+                <select name="childs" class="input" required>
+                    <option value="-" selected>0 child</option>
+                    <option value="1">1 child</option>
+                    <option value="2">2 childs</option>
+                    <option value="3">3 childs</option>
+                    <option value="4">4 childs</option>
+                    <option value="5">5 childs</option>
+                </select>    
+            </div>
+            <input type="submit" value="booknow" name="book" class="btn">    
+        </form>
+    </div>
+
+
+</section>
+
+<style>
+    /* Style for form container */
+.avaliable ,
+.reservation{
+    margin: 20px 80px;
+    margin-left: 400px;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px; /* Adjust width as needed */
+    width: 50%; /* Set the width of each container */
+}
+
+
+
+
+
+/* Style for form boxes */
+.box {
+    margin-bottom: 20px;
+}
+
+/* Style for input fields */
+.input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style for submit button */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+</style>
